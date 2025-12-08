@@ -3,11 +3,11 @@ import getBugHash
 import joinHashBug
 import joinMetricsBug
 
-gitProject="C:\\Users\\sugii syuji\\gitProject\\jsoup"
-outPutFolder="C:\\Users\\sugii syuji\\joinBugHash\\jsoupMethod"
-hashFile="C:\\Users\\sugii syuji\\joinBugHash\\jsoup\\logHash.txt"
-metricsFile="C:\\Users\\sugii syuji\\joinBugHash\\jsoup\\allMethod.csv"
-saveFile="C:\\Users\\sugii syuji\\joinBugHash\\jsoupMethod\\methodData.csv"
+gitProject="C:\\Users\\syuuj\\gitProject\\mybatis-3"
+outPutFolder="C:\\Users\\syuuj\\joinBugHash\\mybatis"
+hashFile="C:\\Users\\syuuj\\joinBugHash\\mybatis\\logHash.txt"
+metricsFile="C:\\Users\\syuuj\\joinBugHash\\mybatis\\allClass.csv"
+saveFile="C:\\Users\\syuuj\\joinBugHash\\mybatis\\classData.csv"
 
 getBugLabel.getBugLabel(gitProject,outPutFolder)
 getBugHash.getBugHash(gitProject,outPutFolder)

@@ -8,7 +8,7 @@ def joinMetricsBug(metricsData,folder,saveFile):
     hashBugDF=pd.read_table(bugData,sep=",")
     metricsDF["num"]=metricsDF["num"]+1
     join=metricsDF.merge(hashBugDF,how="left",on=["num"])
-    cols=["file","class","method","ATFD","ATLD","LAA","FDP","wmc","loc"]
+    cols=["file","class","ATFD","ATLD","LAA","FDP","wmc","loc"]
     join=join.drop_duplicates(subset=cols)  #colsが同じ物を削除⇒ファイル内で他の箇所を変更したもの．コメント編集．タイプミスなど
     join.to_csv(saveFile)   
     
